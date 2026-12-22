@@ -10,7 +10,7 @@ Welcome! You can download the latest version of my resume below.
 
 - [🇬🇧 English Resume](/files/Resume_EN.pdf)
 
-- [🇨🇳 Chinese Resume](/files/Resume_CN.pdf)
+- [🇨🇳 Chinese Resume](../files/resume-cn.pdf)
 
 ---
 
